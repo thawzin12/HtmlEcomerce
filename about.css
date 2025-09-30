@@ -1,0 +1,103 @@
+/* Reset some default styles */
+body,
+h1,
+h2,
+p {
+
+    padding: 0;
+    margin: 15px 0;
+    background: #FFFFFF;
+}
+
+
+p,
+li {
+    color: #3C46FF;
+    font-size: 18px;
+    line-height: 30px;
+}
+
+h1,
+h2 {
+    color: #3C46FF;
+    text-align: center;
+
+}
+
+/* Basic styling for the header */
+
+
+nav ul {
+    list-style-type: none;
+    text-align: center;
+}
+
+nav li {
+    display: inline;
+    margin-right: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.device {
+    text-align: center;
+    margin: 10px;
+}
+
+.device img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* Previous CSS styles */
+
+/* Animation for the images */
+
+/* Rest of the CSS styles */
+.about-section {
+    margin: 20px;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 1px solid #e1e1e1;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.about-section h2 {
+
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.about-section p {
+    color: #000000;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.about-section h3 {
+
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+.about-section ul,
+.about-section ol {
+    margin-left: 20px;
+}
+
+.about-section li {
+    color: #000000;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-top: 5px;
+}
+
+.device p {
+    color: blue;
+    font-weight: 800;
+}

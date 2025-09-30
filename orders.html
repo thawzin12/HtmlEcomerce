@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>order</title>
+    <link rel="icon" type="png/image" href="picture/logo.png">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="sidebarstyle.css">
+    <link rel="icon" type="png/image" href="picture/logo.png">
+    <style>
+        /* Global Styles */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #333;
+
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+
+        main {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .order-form {
+            text-align: left;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        select,
+        input[type="text"],
+        input[type="number"] {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        button[type="submit"] {
+            background-color: green;
+            ;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            padding: 10px 20px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        /* Responsive Styles */
+        @media screen and (max-width: 768px) {
+
+            main {
+                padding: 10px;
+            }
+
+            button[type="submit"] {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <div class="logo_details">
+            <i class="bx bxl-audible icon"></i>
+            <div class="logo_name">Helven</div>
+            <i class="bx bx-menu" id="btn"></i>
+        </div>
+        <ul class="nav-list">
+            <li>
+                <i class="bx bx-search"></i>
+                <input type="text" placeholder="Search...">
+                <span class="tooltip">Search</span>
+            </li>
+            <li>
+                <a href="dashboard.html">
+                    <i class="bx bx-grid-alt"></i>
+                    <span class="link_name">Dashboard</span>
+                </a>
+                <span class="tooltip">Dashboard</span>
+            </li>
+            <li>
+                <a href="profiles.html">
+                    <i class="bx bx-user"></i>
+                    <span class="link_name">User</span>
+                </a>
+                <span class="tooltip">User Profile</span>
+            </li>
+            <li>
+                <a href="chatbox.html">
+                    <i class="bx bx-chat"></i>
+                    <span class="link_name">Message</span>
+                </a>
+                <span class="tooltip">Message</span>
+            </li>
+            <li>
+                <a href="orders.html">
+                    <i class="bx bx-cart-alt"></i>
+                    <span class="link_name">Order</span>
+                </a>
+                <span class="tooltip">Order</span>
+            </li>
+
+            <li>
+                <a href="login.html">
+                    <i class="bx bx-log-out"></i>
+                    <span class="link_name">Logout</span>
+                </a>
+                <span class="tooltip">Logout</span>
+            </li>
+            <li class="profile">
+                <div class="profile_details">
+                    <img src="homepage/soe.jpg" alt="profile image">
+                    <div class="profile_content">
+                        <div class="name">Soe Min Thu</div>
+                        <div class="designation">User</div>
+                    </div>
+                </div>
+
+            </li>
+        </ul>
+    </div>
+    <section class="home-section">
+        <header>
+            <h1>Place Order</h1>
+        </header>
+
+        <main>
+            <section class="order-form">
+                <h2>Select Products</h2>
+                <form action="cart.html" method="get">
+                    <div class="product-option">
+                        <label for="product-type">Product Type:</label>
+                        <select id="product-type" name="product-type">
+                            <option value="phone">Phone</option>
+                            <option value="tablet">Tablet</option>
+                            <option value="computer">Computer</option>
+                            <option value="watch">Watch</option>
+                            <option value="tv">TV</option>
+                        </select>
+                    </div>
+
+                    <div class="product-option">
+                        <label for="product-model">Product Model:</label>
+                        <input type="text" id="product-model" name="product-model">
+
+
+                    </div>
+
+                    <div class="quantity">
+                        <label for="quantity">Quantity:</label>
+                        <input type="number" id="quantity" name="quantity" value="1" min="1">
+                    </div>
+
+                    <button type="submit">Add to Cart</button>
+                </form>
+            </section>
+        </main>
+    </section>
+    <!-- Scripts -->
+    <script src="sidebarscript.js"></script>
+
+</body>
+
+</html>

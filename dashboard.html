@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sale Dashboard</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="sidebarstyle.css">
+    <link rel="icon" type="png/image" href="picture/logo.png">
+
+
+</head>
+<style>
+    /* Reset some default styles */
+    body,
+    h1,
+    ul {
+        margin: 0;
+        padding: 0;
+    }
+
+    a {
+        text-decoration: none;
+    }
+
+    /* Basic styling */
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+    }
+
+    header {
+        background-color: #333;
+        color: #fff;
+        text-align: center;
+        padding: 20px;
+    }
+
+
+    main {
+        max-width: 1200px;
+        margin: 20px auto;
+        padding: 20px;
+        background-color: #fff;
+        box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    footer {
+        text-align: center;
+        background-color: #333;
+        color: #fff;
+        padding: 10px;
+    }
+
+    /* Additional CSS for the content under "Welcome to your Sales Dashboard" */
+    .dashboard-content {
+        margin: 20px;
+        padding: 20px;
+        background-color: #ffffff;
+        border: 1px solid #e1e1e1;
+        border-radius: 5px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .dashboard-content h2 {
+        color: #333;
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+
+    .dashboard-content p {
+        color: #666;
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .dashboard-content h3 {
+        color: #444;
+        font-size: 20px;
+        margin-top: 20px;
+    }
+
+    .dashboard-content ul,
+    .dashboard-content ol {
+        margin-left: 20px;
+    }
+
+    .dashboard-content li {
+        color: #666;
+        font-size: 16px;
+        line-height: 1.5;
+        margin-top: 5px;
+    }
+
+    .sidebar {
+        z-index: 100;
+    }
+</style>
+
+<body>
+
+    <div class="sidebar">
+        <div class="logo_details">
+            <i class="bx bxl-audible icon"></i>
+            <div class="logo_name">Helven</div>
+            <i class="bx bx-menu" id="btn"></i>
+        </div>
+        <ul class="nav-list">
+            <li>
+                <i class="bx bx-search"></i>
+                <input type="text" placeholder="Search...">
+                <span class="tooltip">Search</span>
+            </li>
+            <li>
+                <a href="dashboard.html">
+                    <i class="bx bx-grid-alt"></i>
+                    <span class="link_name">Dashboard</span>
+                </a>
+                <span class="tooltip">Dashboard</span>
+            </li>
+            <li>
+                <a href="profiles.html">
+                    <i class="bx bx-user"></i>
+                    <span class="link_name">Profile</span>
+                </a>
+                <span class="tooltip">User Profile</span>
+            </li>
+            <li>
+                <a href="chatbox.html">
+                    <i class="bx bx-chat"></i>
+                    <span class="link_name">Message</span>
+                </a>
+                <span class="tooltip">Message</span>
+            </li>
+
+
+            <li>
+                <a href="orders.html">
+                    <i class="bx bx-cart-alt"></i>
+                    <span class="link_name">Order</span>
+                </a>
+                <span class="tooltip">Order</span>
+            </li>
+
+            <li>
+                <a href="login.html">
+                    <i class="bx bx-log-out"></i>
+                    <span class="link_name">Logout</span>
+                </a>
+                <span class="tooltip">Logout</span>
+            </li>
+            <li class="profile">
+                <div class="profile_details">
+                    <img src="homepage/soe.jpg" alt="profile image">
+                    <div class="profile_content">
+                        <div class="name">Soe Min Thu</div>
+                        <div class="designation">User</div>
+                    </div>
+                </div>
+
+            </li>
+
+        </ul>
+    </div>
+    <section class="home-section">
+
+
+        <header>
+            <h1>Helven Sale Dashboard</h1>
+        </header>
+        <main>
+            <section class="dashboard-content">
+                <h2>Welcome to Helven Sales Dashboard</h2>
+                <p>
+                    Welcome, valued user, to the heart of Helven sales operations. This dynamic Sales Dashboard is your
+                    gateway to
+                    comprehensive insights, enabling you to navigate your sales landscape with precision and confidence.
+                    In this space, we empower you to harness the full potential of your sales data, streamline your
+                    processes,
+                    and elevate your business to new heights.
+                </p>
+
+                <h3>Recent Sales</h3>
+                <ul>
+                    <li>Realme C53 - 499,900 Ks</li>
+                    <li>Tecno Pop 7 - 199,500 Ks</li>
+                    <li>Itel S23 - 290,900 Ks</li>
+                    <li>Macbook Air MQKW3 - 4,860,000 Ks</li>
+                    <li>Asus VivoBook - 1796,000 Ks</li>
+                    <li>HP Pavillion - 2,808,000 Ks</li>
+                    <li>Lenovo ideaPad - 3,300,000 Ks</li>
+                    <li>Samsung QLED 4K - 11,331,000 Ks</li>
+                    <li>Redmi 10A - 278,000 Ks</li>
+                    <li>Redmi Note 12 Pro Plus - 999,000 Ks</li>
+                    <li>Redmi 12C - 317,000 Ks</li>
+                    <li>Apple Watch Series8 - 1,510,000 Ks</li>
+                    <li>Honor Pad X8 - 479,900 Ks</li>
+                    <li> Huawei Matepad - 699,000 Ks</li>
+                </ul>
+                <h3>Top Performing Products</h3>
+                <ol>
+                    <li>iPhone 14 Pro Max - 3,730,000 Ks</li>
+                    <li>Samsung S23 ULtra - 4,519,000 Ks</li>
+                    <li>Redmi Note 12 Pro - 627,000 Ks</li>
+                    <li>Realme C55 - 619,900 Ks</li>
+                    <li>Realme 10 - 649,900 Ks</li>
+                    <li>Huawei Nova 11 i - 599,000 Ks</li>
+                    <li>Huawei P60 Pro - 2,899,000 Ks</li>
+                    <li>Xiaomi Pad 6 - 939,000 Ks</li>
+                    <li>Macbook Air MQKW3 - 4,860,000 Ks</li>
+                    <li>Asus VivoBook - 1796,000 Ks</li>
+                    <li>HP Pavillion - 2,808,000 Ks</li>
+                    <li>Lenovo ideaPad - 3,300,000 Ks</li>
+                    <li>Samsung QLED 4K - 11,331,000 Ks</li>
+                    <li>Samsung Smart - 3,260,000 Ks</li>
+                    <li>SamsungS6 Lite - 1,509,000 Ks</li>
+                    <li>Apple Watch Series8 - 1,510,000 Ks</li>
+                    <li>Apple MP6L3 - 1,510,000 Ks</li>
+                </ol>
+
+                <h2>Unlocking the Power of Sales Analytics</h2>
+                <p>
+                    In today's competitive market, understanding your sales data is crucial for making informed
+                    decisions.
+                    Sales analytics can provide valuable insights into your business's performance, customer behavior,
+                    and product trends. With the right tools and strategies, you can unlock the full potential of your
+                    sales dashboard.
+                </p>
+                <h3>The Importance of Data Visualization</h3>
+                <p>
+                    Data visualization is a key component of effective sales analytics. Charts, graphs, and interactive
+                    visualizations can help you quickly grasp trends and patterns in your sales data. Consider
+                    implementing
+                    line charts to track sales growth over time, pie charts to analyze product sales distribution, and
+                    heatmaps
+                    to identify peak buying hours.
+                </p>
+                <p>
+                    Additionally, interactive dashboards allow you to customize views and filter data, enabling you to
+                    focus
+                    on
+                    specific aspects of your sales performance. This level of flexibility can help you spot
+                    opportunities
+                    and
+                    areas for improvement with ease.
+                </p>
+                <h3>Optimizing Product Listings</h3>
+                <p>
+                    One of the ways to boost sales is by optimizing your product listings. Ensure that each product has
+                    a
+                    clear
+                    and enticing description, high-quality images, and customer reviews. Use A/B testing to experiment
+                    with
+                    different product titles, pricing strategies, and promotional banners.
+                </p>
+                <p>
+                    Don't forget to monitor the performance of individual products. Identify best-sellers and
+                    slow-moving
+                    items,
+                    and adjust your inventory and marketing efforts accordingly. By regularly reviewing and optimizing
+                    your
+                    product listings, you can maximize sales potential.
+                </p>
+                <h3>Personalized Marketing Campaigns</h3>
+                <p>
+                    Tailoring your marketing campaigns to individual customer preferences can significantly impact
+                    sales.
+                    Use data from your sales dashboard to segment customers based on their buying history, demographics,
+                    and interests. Implement personalized email marketing, product recommendations, and targeted
+                    promotions.
+                </p>
+                <p>
+                    Furthermore, monitor the effectiveness of your marketing campaigns through conversion tracking and
+                    click-through rates. Analyzing this data allows you to refine your strategies for better results.
+                </p>
+
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2023 Helven</p>
+        </footer>
+
+
+
+
+    </section>
+    <!-- Scripts -->
+    <script src="sidebarscript.js"></script>
+
+
+</body>
+
+</html>

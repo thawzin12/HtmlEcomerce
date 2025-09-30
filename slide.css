@@ -1,0 +1,36 @@
+.slideshow {
+    width: 95%;
+    margin: auto;
+    overflow: hidden;
+    border: 2px solid gold;
+}
+
+.slidecontainer {
+    display: flex;
+    -webkit-animation: ease-out;
+    animation: slideshow 50s ease-out infinite;
+}
+
+.slideshow img {
+    width: calc(100%/3);
+    height: auto;
+}
+
+
+@keyframes slideshow {
+
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    16.666%,
+    50% {
+        transform: translateX(calc(-100% * 1));
+    }
+
+    33.333%,
+    66.66% {
+        transform: translate(calc(-100%*2));
+    }
+}

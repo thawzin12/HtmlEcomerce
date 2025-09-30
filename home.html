@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="png/image" href="picture/logo.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="jsfile/animate.css">
+    <title>Device</title>
+    <link rel="preconect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="ofhome.css">
+    <link rel="stylesheet" href="slide.css">
+    <link rel="stylesheet" href="searchboxstyles.css">
+    <link rel="stylesheet" 
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta2/css/all.min.css"
+        integrity="sha512-YWzhKL2whUzgiheMoBFwW8CKV4qpHQAEuvilg9FAn5VJUDwKZZxkJNuGM4XkWuk94WCrrwslk8yWNGmY1EduTA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://kit.fontawesome.com/b4a2e866f3.js" crossorigin="anonymous"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 0
+        }
+
+        i {
+            color: green;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="space"></div>
+    <header>
+        <nav>
+            <ul class='nav-bar'>
+                <li class='logocontainer '><a href='home.html'><img src='picture/logo.png'
+                            class="logoo animate__rubberBand animate__animated rubberBand"
+                            style="animation-delay:1500ms" /></a>
+                </li>
+                <input type='checkbox' id='check' />
+                <span class="menu ">
+      l              <li><a href="home.html" class="animate__rubberBand animate__animated rubberBand">Home</a></li>k
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="profiles.html">Account</a></li>
+                    <label for="check" class="close-menu"><i class="fas fa-times"></i></label>
+                </span>
+                <label for="check" class="open-menu"><i class="fas fa-bars"></i></label>
+            </ul>
+        </nav>
+    </header>
+    <div id="search">
+        <div class="search-container ">
+            <input type="text" class="search-box" placeholder="Search for products...">
+            <button class="search-button">Search</button>
+        </div>
+    </div>
+    <div class="chat"><a href="chatbox.html"><i class="fa-regular fa-message fa-3x"></i></a></div>
+
+
+    <div class="center" id="head ">
+        <div class="slideshow">
+            <div class="slidecontainer">
+                <img src="homepage/phonewall8.webp" alt="adverdisement">
+                <img src="homepage/sale.jpg" alt="adverdisement">
+                <img src="homepage/phoneadvertise.webp" alt="adverdisement">
+                <img src="homepage/phonewall5.jpg" alt="adverdisement">
+                <img src="homepage/phonewall10.jpg" alt="adverdisement">
+                <img src="homepage/phonewall4.jpg" alt="adverdisement">
+                <img src="homepage/comwall4.webp" alt="adverdisement">
+                <img src="homepage/comwall2.jpg" alt="computer">
+                <img src="homepage/comwall3.jpg" alt="computer">
+                <img src="homepage/comwall4.webp" alt="computer">
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="flexcontainer">
+            <div class="col">
+                <a href="phone.html"> <img src="homepagepic/phone.jpg" class="item" alt="phonepicture">
+                    <figcaption>
+                        <center>Phone</center>
+                    </figcaption>
+                </a>
+            </div>
+            <div class="col">
+                <a href="computer.html"> <img src="homepagepic/computer.jpg" class="item" alt="computerpicture">
+                    <figcaption>
+                        <center>Computer</center>
+                    </figcaption>
+                </a>
+            </div>
+            <div class="col">
+                <a href="tablet.html"><img src="homepagepic/tablet.jpg" class="item" alt="tabletpicture">
+                    <figcaption>
+                        <center>Tablet</center>
+                    </figcaption>
+                </a>
+            </div>
+            <div class="col">
+                <a href="tv.html"><img src="homepagepic/tv.jpg" class="item" alt="tvpicture">
+                    <figcaption>
+                        <center>Tv</center>
+                    </figcaption>
+                </a>
+            </div>
+            <div class="col">
+                <a href="watch.html"> <img src="homepage/watchwall.webp" class="item" alt="watch">
+                    <figcaption>
+                        <center>Smart Watch</center>
+                    </figcaption>
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <div class="buttom">
+            <div class="seconddiv">
+                <div class="connect">
+
+                    <a href="https://www.youtube.com/@Helven669"><i class="fa-brands fa-youtube fa-2x"></i></a>
+                    <a href="https://www.facebook.com/profile.php?id=100069410468222">
+                        <i class="fa-brands fa-facebook fa-2x"></i></a>
+
+
+                </div>
+                <div class="connect">
+                    <p>follow us</p>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="con">
+            <p class="copy">&copy; 2023 Helven Sale. All right reserved.</p>
+            <p class="discla" style="text-align: center;">Disclaimer: All product images are for illustrative purposes
+                only. Actual products may
+                vary.
+            </p>
+        </div>
+        <div class="up"><a href="#search"><i class="fa-solid fa-angle-up fa-2x"></i></a></div>
+
+    </footer>
+
+    <script src="jsfile/scrool.js"></script>
+    <script>
+
+        ScrollReveal().reveal('.logocontainer', {
+            origin: 'top',
+            distance: '50px',
+            duration: 1000
+        });
+        ScrollReveal().reveal('.menu', {
+            origin: 'top',
+            distance: '50px',
+            duration: 1000,
+            delay: 1000
+        });
+        ScrollReveal().reveal('.search-container', {
+            origin: 'right',
+            distance: '100px',
+            duration: 1000,
+            delay: 1000
+        });
+        ScrollReveal().reveal('.container', {
+            origin: 'right',
+            distance: '100px',
+            duration: 1000,
+            xdelay: 1000
+
+        })
+        ScrollReveal().reveal('.slideshow', {
+            origin: 'right',
+            distance: '100px',
+            duration: 1000,
+            delay: 1000
+
+        })
+
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        .a {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            flex-wrap: wrap;
+
+
+
+        }
+
+        img {
+            width: 20%;
+            transform: rotate(20deg);
+            border: 10px solid lightskyblue;
+            border-radius: 50px;
+
+        }
+
+        .main {
+            width: 90%;
+
+            margin: 200px auto;
+            display: warp;
+        }
+
+        @media (max-width:375px) {
+            .a {
+                width: 100%;
+
+            }
+
+            image {
+                margin: 0 auto;
+                width: 100%;
+                border-radius: 10px;
+            }
+
+            .s {
+                z-index: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="a">
+            <img class="f" src="service.jpg" />
+            <img class="s" src="stuffs.jpg" />
+            <img class="t" src="sport.jpg" />
+        </div>
+    </div>
+</body>
+
+</html>

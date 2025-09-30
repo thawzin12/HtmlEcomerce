@@ -1,0 +1,101 @@
+.head center h3 {
+    font-family: 'Poppins', 'Times New Roman', Times, serif;
+    font-size: 1em;
+
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    font-family: 'Roboto', Arial, Helvetica, sans-serif, sans-serif;
+}
+
+.box h3 {
+    font-weight: 400;
+
+}
+
+.head {
+    margin-bottom: 50px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.row .column img {
+    width: 200px;
+    height: 200px;
+    align-content: center;
+
+}
+
+
+.box a {
+    font-size: 18px;
+    color: inherit;
+    color: blue;
+}
+
+.column {
+    width: 25%;
+    border: 2px solid #059862;
+    border-collapse: collapse;
+    text-align: center;
+
+    float: left;
+    padding: 15px;
+}
+
+.box p {
+    font-size: 1.2rem;
+    margin: 5px 0;
+}
+
+.Purchase {
+    padding: 12px;
+    color: white;
+    background-color: blue;
+    text-align: center;
+    cursor: pointer;
+    min-width: 80%;
+    font-size: 1.2rem;
+    border-radius: 12px;
+}
+
+.Purchase:hover {
+    opacity: 0.7;
+    font-size: 18px;
+}
+
+
+@media(max-width: 950px) {
+    .column {
+        width: 33.3%;
+    }
+}
+
+@media(max-width:700px) {
+    .column {
+        width: 50%;
+    }
+}
+
+@media(max-width:500px) {
+    .row .column img {
+        width: 200px;
+        height: 200px;
+    }
+}
+
+@media(max-width:450px) {
+    .column {
+        width: 100%;
+    }
+}
+
+@media(max-width:300px) {
+    .head center h3 {
+        font-weight: 200;
+    }
+}

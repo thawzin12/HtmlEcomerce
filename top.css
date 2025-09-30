@@ -1,0 +1,16 @@
+.up {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    margin: 20px 0;
+    width: 100%;
+    background-color: #F0F1F3;
+    height: 50px;
+}
+
+i {
+
+    color: #0CA678;
+}

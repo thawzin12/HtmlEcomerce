@@ -1,0 +1,140 @@
+.body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Poppins' Arial, Helvetica, sans-serif;
+}
+
+.column {
+        width: 25%;
+        height: 800px;
+        border: 1px solid #059862;
+        text-align: center;
+        font-family: 'Roboto', Arial, Helvetica, sans-serif;
+        float: left;
+        padding: 15px;
+}
+
+
+* {
+        box-sizing: border-box;
+}
+
+.model {
+        margin: 5px 0;
+        font-family: 'Roboto', Arial, Helvetica, sans-serif;
+}
+
+.model center {
+        font-size: larger;
+}
+
+.model center center {
+        opacity: 0.3;
+}
+
+
+.logo {
+        width: 40px;
+        height: 40px;
+}
+
+.picture {
+        width: 200px;
+        height: 200px;
+        align-items: center;
+}
+
+.pic {
+        margin-top: 16px;
+        margin-bottom: 3px;
+        overflow: hidden;
+        border-radius: 10px;
+}
+
+.stat {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 8px 0px;
+        border-bottom: 1.5px solid black;
+        font-size: 1rem;
+        white-space: pre;
+}
+
+.main .stat :nth-child(even) {
+        opacity: 0.8;
+}
+
+.main .stat :nth-child(odd) {
+        font-weight: 500;
+}
+
+.fs {
+        font-size: 16px;
+}
+
+.price {
+        font-size: 16px;
+}
+
+.payment.hover {
+        opacity: 0.8;
+}
+
+.payment {
+        padding: 12px;
+        color: white;
+        outline: none;
+        background-color: blue;
+        text-align: center;
+        cursor: pointer;
+        min-width: 60%;
+        font-size: 18px;
+        border-radius: 10px;
+        text-align: center;
+}
+
+a {
+        text-decoration: none;
+}
+
+
+
+@media(max-width: 1100px) {
+        .column {
+                width: 33.3%;
+        }
+}
+
+@media(max-width:770px) {
+        .column {
+                width: 50%;
+        }
+
+        .boxtitle .logo {
+                width: 35px;
+                height: 35px;
+        }
+}
+
+@media(max-width:510px) {
+
+        .fs,
+        price {
+                font-size: 12px;
+        }
+
+        .column {
+                width: 100%;
+        }
+}
+
+@media(max-width:400px) {
+        .pic img {
+                width: 150px;
+                height: 150px;
+        }
+
+
+
+}

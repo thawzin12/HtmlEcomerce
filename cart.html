@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="png/image" href="picture/logo.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Your Electronics Store</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Global Styles */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+
+
+        main {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Cart Styles */
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            padding: 10px;
+            background-color: #fff;
+        }
+
+        .cart-item img {
+            max-width: 100px;
+            max-height: 100px;
+            margin-right: 10px;
+        }
+
+        .cart-item-details {
+            flex-grow: 1;
+        }
+
+        .cart-item-details h3 {
+            margin: 0;
+        }
+
+        .cart-item-quantity input {
+            width: 40px;
+            padding: 5px;
+            text-align: center;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            margin: 0 10px;
+        }
+
+        .cart-action {
+            text-align: right;
+        }
+
+        .cart-action button {
+            background-color: #333;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            padding: 10px 20px;
+            font-weight: bold;
+        }
+
+        /* Responsive Styles */
+        @media screen and (max-width: 768px) {
+
+
+            main {
+                padding: 10px;
+            }
+
+            .cart-item img {
+                max-width: 80px;
+                max-height: 80px;
+                margin-right: 10px;
+            }
+
+            .cart-item-quantity input {
+                width: 30px;
+                padding: 3px;
+                text-align: center;
+            }
+
+            .cart-action button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Shopping Cart</h1>
+    </header>
+
+
+
+    <main>
+        <h2>Your Cart</h2>
+        <form action="payment.html" post="get">
+            <div class="cart-item">
+                <img src="phone/apple/apple4.jpg" alt="Phone">
+                <div class="cart-item-details">
+                    <h3>iPhone 13 Pro</h3>
+                    <p>Model: 256GB Space Gray</p>
+                </div>
+                <div class="cart-item-quantity">
+                    <input type="number" value="1" min="1">
+                </div>
+            </div>
+
+            <div class="cart-item">
+                <img src="phone/honor/honor4.jpg" alt="Phone">
+                <div class="cart-item-details">
+                    <h3>Honor x9a</h3>
+                    <p>256GB</p>
+
+                </div>
+                <div class="cart-item-quantity">
+                    <input type="number" value="1" min="1">
+                </div>
+            </div>
+            <!-- Add more cart items here -->
+
+            <div class="cart-action">
+                <button>Checkout</button>
+            </div>
+        </form>
+    </main>
+</body>
+
+</html>

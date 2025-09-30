@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Account - Your Electronics Store</title>
+    <link rel="stylesheet" href="sidebarstyle.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="icon" type="png/image" href="picture/logo.png">
+    <link rel="icon" type="png/image" href="picture/logo.png">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Global Styles */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        /* User Account Styles */
+        .user-details {
+            text-align: left;
+        }
+
+        .user-details h2 {
+            margin: 0;
+        }
+
+        .user-details p {
+            margin-top: 10px;
+        }
+
+        .user-actions {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .user-actions a {
+            display: inline-block;
+            background-color: green;
+            color: #fff;
+            text-decoration: none;
+            padding: 10px 20px;
+            margin-right: 10px;
+            border-radius: 4px;
+        }
+
+        a:hover:focus {
+            background-color: #85E6C5;
+        }
+
+        /* Responsive Styles */
+        @media screen and (max-width: 768px) {
+
+
+            main {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <div class="logo_details">
+            <i class="bx bxl-audible icon"></i>
+            <div class="logo_name">Helven</div>
+            <i class="bx bx-menu" id="btn"></i>
+        </div>
+        <ul class="nav-list">
+            <li>
+                <i class="bx bx-search"></i>
+                <input type="text" placeholder="Search...">
+                <span class="tooltip">Search</span>
+            </li>
+            <li>
+                <a href="dashboard.html">
+                    <i class="bx bx-grid-alt"></i>
+                    <span class="link_name">Dashboard</span>
+                </a>
+                <span class="tooltip">Dashboard</span>
+            </li>
+            <li>
+                <a href="profiles.html">
+                    <i class="bx bx-user"></i>
+                    <span class="link_name">User</span>
+                </a>
+                <span class="tooltip">User Profiles</span>
+            </li>
+            <li>
+                <a href="chatbox.html">
+                    <i class="bx bx-chat"></i>
+                    <span class="link_name">Message</span>
+                </a>
+                <span class="tooltip">Message</span>
+            </li>
+
+            <li>
+                <a href="orders.html">
+                    <i class="bx bx-cart-alt"></i>
+                    <span class="link_name">Order</span>
+                </a>
+                <span class="tooltip">Order</span>
+            </li>
+
+            <li>
+                <a href="login.html">
+                    <i class="bx bx-log-out"></i>
+                    <span class="link_name">Logout</span>
+                </a>
+                <span class="tooltip">Logout</span>
+            </li>
+            <li class="profile">
+                <div class="profile_details">
+                    <img src="homepage/soe.jpg" alt="profile image">
+                    <div class="profile_content">
+                        <div class="name">Soe Min Thu</div>
+                        <div class="designation">Admin</div>
+                    </div>
+                </div>
+
+            </li>
+        </ul>
+    </div>
+    <section class="home-section">
+        <main>
+            <div class="user-details">
+                <h2>User Information</h2>
+                <p><strong>Name:</strong>Soe Min Thu</p>
+                <p><strong>Email:</strong>soe255@gmail.com</p>
+                <p><strong>Phone:</strong>09-792478211</p>
+
+
+            </div>
+
+            <div class="user-actions">
+                <a href="settings.html">Change Password</a>
+                <a href="cart.html">View Orders</a>
+            </div>
+        </main>
+    </section>
+    <!-- Scripts -->
+    <script src="sidebarscript.js"></script>
+
+
+
+</body>
+
+</html>

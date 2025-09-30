@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="png/image" href="picture/logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <title>Helven</title>
+    <link rel="stylesheet" href="lock.css">
+    <style>
+        h2 {
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+    </style>
+</head>
+
+<body>
+    
+    <div class="main" id="log_out">
+        <div class="circle"></div>
+        <div class="container">
+            <div class="box">
+                <form action="home.html" method="get">
+                    <center>
+                        <h2>Login</h2>
+                    </center>
+                    <label for="email"> Email:</label>
+                    <input type="email" id="email" name="email" id="email" class="innerinput" required="required"
+                        placeholder="------------@gmail.com">
+                    <label for="password">Password:</label>
+                    <input type="password" name="password" id="password" class="innerinput" required="required"
+                        placeholder="8-15 characters" minlength="8" maxlength="15"
+                        pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}">
+                    <div class="clickcontainer">
+                        <input type="submit" value="Login" class="click">
+                        <input type="reset" value="Reset" class="click">
+                    </div>
+                    <div class="forget">
+                        <div>
+                            <input type="checkbox" id="check"><label for="check" class="checkbox">Remember
+                                Me</label>
+                        </div>
+                        <div>Forgot Password</div>
+                    </div>
+                    <div class="register">Don't have an account? <a href="Signup.html" class="regist">Signup</a>
+                    </div>
+                    <div class="privacy">
+                        <input type="checkbox"> <label for="checkbox" class="checkbox">
+                            Terms and Privacy
+                        </label>
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</body>
+
+</html>
