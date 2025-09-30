@@ -1,67 +1,62 @@
 body {
-    padding: 0;
-    margin: 0;
-
+  padding: 0;
+  margin: 0;
 }
 
 img {
-    width: 300px;
-    height: 230px;
-
-
+  width: 300px;
+  height: 230px;
 }
 
 tr {
-    line-height: 40px;
+  line-height: 40px;
 }
 
 table {
-    margin: 0 auto;
-    border: 2px solid #94A684;
-    border-collapse: collapse;
+  margin: 0 auto;
+  border: 2px solid #94a684;
+  border-collapse: collapse;
 }
 
 .secondcolumn {
-    text-align: right;
+  text-align: right;
 }
 
 tr:nth-child(even) {
-    background: #C8FFE0;
+  background: #c8ffe0;
 }
 
 th {
-    background: #1B9C85;
-    color: white;
-    font-size: 1.5rem;
-    font-family: 'Roboto', Arial, Helvetica, sans-serif;
+  background: #1b9c85;
+  color: white;
+  font-size: 1.5rem;
+  font-family: "Roboto", Arial, Helvetica, sans-serif;
 }
 
-
 td {
-    font-size: 1.1rem;
-    font-family: Arial, Helvetica, sans-serif;
-
+  font-size: 1.1rem;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 .secondcolumn {
-    opacity: 0.8;
+  opacity: 0.8;
 }
 
 .odd {
-    background: #ADC4CE;
+  background: #adc4ce;
 }
 
-@media(max-width:300px) {
-    table {
-        width: 200px;
-    }
+@media (max-width: 300px) {
+  table {
+    width: 200px;
+  }
 
-    img {
-        width: 200px;
-        height: 200px;
-    }
+  img {
+    width: 200px;
+    height: 200px;
+  }
 
-    tr {
-        line-height: 50px;
-    }
+  tr {
+    line-height: 50px;
+  }
 }
